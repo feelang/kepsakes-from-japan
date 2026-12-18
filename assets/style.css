@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;
+  background: #faf8f3;
+  color: #302b26;
+  font-family: "Noto Serif SC", "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.9;
+}
+body { max-width: 680px; margin: 0 auto; padding: 24px 24px 64px; }
+a { color: #80523b; text-underline-offset: .2em; }
+.site-header { font-size: .85rem; padding-bottom: 16px; border-bottom: 1px solid #e3dcd0; }
+.site-header a { text-decoration: none; }
+main { padding-top: 36px; }
+h1 { font-size: clamp(1.65rem, 5vw, 2.1rem); line-height: 1.45; margin: 0 0 24px; }
+.intro { color: #736b61; }
+.essays { margin-top: 36px; padding-left: 1.6em; }
+.essays li { padding: 12px 0; }
+article p { margin: 1.3em 0; overflow-wrap: anywhere; }
+article img { display: block; max-width: 100%; height: auto; margin: 2em auto; border-radius: 2px; }
+hr { border: 0; border-top: 1px solid #e3dcd0; margin: 2em 0; }
+.back { margin-top: 48px; font-size: .9rem; }

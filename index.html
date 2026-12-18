@@ -1,0 +1,12 @@
+---
+layout: default
+title: 文章目录
+---
+<h1>{{ site.title | escape }}</h1>
+<p class="intro">{{ site.description | escape }}</p>
+<ol class="essays">
+  {% assign essays = site.pages | where: "layout", "article" | sort: "path" %}
+  {% for essay in essays %}
+  <li><a href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a></li>
+  {% endfor %}
+</ol>
