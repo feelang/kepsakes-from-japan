@@ -7,6 +7,9 @@ title: 文章目录
 <ol class="essays">
   {% assign essays = site.pages | where: "layout", "article" | sort: "path" %}
   {% for essay in essays %}
+  {% assign extension = essay.path | split: '.' | last %}
+  {% if extension == 'md' and essay.title %}
   <li><a href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a></li>
+  {% endif %}
   {% endfor %}
 </ol>
